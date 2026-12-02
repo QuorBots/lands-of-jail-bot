@@ -2,7 +2,7 @@
 
 ## Sign in once
 
-Open the emulator in MuMu Player, start Lands of Jail and sign in. The title screen asks you to agree to the game's terms: that tick is yours to give, once. On a young account, QuorBots follows the game's own tutorial hand and presses its Skip Tutorial, but never a Diamond or real-money price. The world map, which gathering needs, opens partway through the tutorial.
+Open the emulator in MuMu Player or LDPlayer, start Lands of Jail and sign in. The title screen asks you to agree to the game's terms: that tick is yours to give, once. On a young account, QuorBots follows the game's own tutorial hand and presses its Skip Tutorial, but never a Diamond or real-money price. The world map, which gathering needs, opens partway through the tutorial.
 
 ## Add an account for each character
 

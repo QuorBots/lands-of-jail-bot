@@ -49,7 +49,7 @@ Tick the ones you want on each account. QuorBots works through them, then moves 
 ## Get started
 
 1. Download QuorBots from [quorbots.com/download](https://quorbots.com/download/), for Windows 10 or 11 (64-bit). It is free to try: every action for 3 days, then the free version for good, with no key and no card.
-2. Install MuMu Player, the free Android emulator, from QuorBots' Install page, which makes your emulators and puts Lands of Jail on each.
+2. Install MuMu Player, the free Android emulator, from QuorBots' Install page, which makes your emulators and puts Lands of Jail on each. Using LDPlayer 14 instead? Pick it at the top of QuorBots' Settings page first; the Install page works the same.
 3. Sign in to Lands of Jail once in each emulator.
 4. On QuorBots' Accounts page, add each of your accounts, tick the actions you want in its Editor, and press Start.
 
@@ -57,7 +57,7 @@ The full setup for Lands of Jail is in [docs/setup.md](docs/setup.md).
 
 ## Guides
 
-- [Lands of Jail farm accounts, farming while you're offline](docs/farms.md)
+- [Lands of Jail auto farm: farm accounts working while you're offline](docs/farms.md)
 - [How to set up the Lands of Jail bot on your PC](docs/setup.md)
 - [Questions and answers](docs/faq.md)
 

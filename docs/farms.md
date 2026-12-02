@@ -1,4 +1,4 @@
-# Lands of Jail farm accounts, farming while you're offline
+# Lands of Jail auto farm: farm accounts working while you're offline
 
 ## A farm's jobs
 
@@ -35,4 +35,4 @@ A key has no account limit. One login can hold several characters: add an accoun
 
 ---
 
-On the website: [Lands of Jail farm accounts, farming while you're offline](https://quorbots.com/lands-of-jail-bot/#farms). Back to [the Lands of Jail bot's documentation](../README.md).
+On the website: [Lands of Jail auto farm: farm accounts working while you're offline](https://quorbots.com/lands-of-jail-bot/#farms). Back to [the Lands of Jail bot's documentation](../README.md).
